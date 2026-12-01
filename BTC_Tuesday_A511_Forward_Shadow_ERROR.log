@@ -1,0 +1,13 @@
+/home/runner/work/bababot-discovery/bababot-discovery/research/tuesday_a511_forward_shadow.py:117: Pandas4Warning: Timestamp.dayofweek is deprecated and will be removed in a future version. Use Timestamp.day_of_week instead.
+  if local.dayofweek != 1:
+Traceback (most recent call last):
+  File "/home/runner/work/bababot-discovery/bababot-discovery/research/tuesday_a511_forward_shadow.py", line 481, in <module>
+    main()
+  File "/home/runner/work/bababot-discovery/bababot-discovery/research/tuesday_a511_forward_shadow.py", line 477, in main
+    mode_settle(args, state)
+  File "/home/runner/work/bababot-discovery/bababot-discovery/research/tuesday_a511_forward_shadow.py", line 343, in mode_settle
+    date_wib, t = target_timestamp(args.target_date)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/bababot-discovery/bababot-discovery/research/tuesday_a511_forward_shadow.py", line 118, in target_timestamp
+    raise RuntimeError(f"target {date_wib} is not Tuesday WIB")
+RuntimeError: target 2026-12-02 is not Tuesday WIB
